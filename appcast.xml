@@ -1,53 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
-  <channel>
-    <title>Vibe Voice</title>
-    <link>https://raw.githubusercontent.com/zach-lloyd-dev/vibevoice-releases/main/appcast.xml</link>
-    <description>Most recent changes with links to updates.</description>
-    <language>en</language>
-    <item>
-      <title>Version 1.1.1</title>
-      <description><![CDATA[
-        <h2>What's New in Vibe Voice 1.1.1</h2>
-        <ul>
-          <li>Fix: Closing Settings while History is open no longer breaks dock behavior</li>
-          <li>Fix: Observer memory leak in window close handlers</li>
-          <li>Fix: Silent database errors now logged for debugging</li>
-          <li>Improved code quality and stability</li>
-        </ul>
-      ]]></description>
-      <pubDate>Sun, 09 Mar 2026 22:30:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://github.com/zach-lloyd-dev/vibevoice/releases/download/v1.1.1/VibeVoice-1.1.1.dmg"
-        sparkle:version="3"
-        sparkle:shortVersionString="1.1.1"
-        sparkle:edSignature="l0nkLOcAeT8wlS+3AhkscZEtqeGcImrkyxEonceDr0KFAyAlkns7SvDOkYCHwu6eChGCAyQJb/sjMNhzWeYbDA=="
-        length="10186931"
-        type="application/octet-stream"
-      />
-    </item>
-    <item>
-      <title>Version 1.1.0</title>
-      <description><![CDATA[
-        <h2>What's New in Vibe Voice 1.1.0</h2>
-        <ul>
-          <li>Transcript History — browse, search, copy, and delete past transcriptions (Cmd+Shift+T)</li>
-          <li>Clear All with confirmation dialog</li>
-          <li>Static timestamps on transcription entries</li>
-          <li>Improved stability and performance</li>
-        </ul>
-      ]]></description>
-      <pubDate>Wed, 19 Feb 2026 15:00:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://github.com/zach-lloyd-dev/vibevoice-releases/releases/download/v1.1.0/VibeVoice-1.1.0.dmg"
-        sparkle:version="2"
-        sparkle:shortVersionString="1.1.0"
-        sparkle:edSignature="y3LLYtg410iyhYP+uzUs0HTO9V1LAvLHrP9PuY/AgkYVhYnwiZJzVCra3dh4V7iSfWLwuaw0Wf+gzXjvnjFMBQ=="
-        length="9345799"
-        type="application/octet-stream"
-      />
-    </item>
-  </channel>
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>VibeVoice</title>
+        <item>
+            <title>1.1.3</title>
+            <pubDate>Thu, 25 Jun 2026 14:12:23 -0500</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>What's New in Vibe Voice 1.1.3</h2>
+<ul>
+  <li><b>Fixed:</b> A recording could get stuck on "Recording" with no way to stop or quit the app. It now always recovers.</li>
+  <li><b>New:</b> A "Stop / Reset" item in the menu-bar menu instantly clears a stuck recording or error.</li>
+  <li><b>Fixed:</b> Switching audio devices (AirPods, headphones) mid-recording now resets cleanly instead of freezing.</li>
+  <li><b>Faster:</b> The first transcription after launch is much quicker — the speech model now loads once, not twice.</li>
+  <li><b>Improved:</b> The floating indicator now shows "Transcribing…" so you can tell it's working.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/zach-lloyd-dev/vibevoice-releases/releases/download/v1.1.3/VibeVoice-1.1.3.dmg" length="10213402" type="application/octet-stream" sparkle:edSignature="3GOEZEFpYVN53+jt464Owg1t/0++Y9JgTvau+kyKXo9AhKEeP7BeckSokOnKtEF8TzQFEiA4H2nqLR+sIggMCw=="/>
+        </item>
+    </channel>
 </rss>
