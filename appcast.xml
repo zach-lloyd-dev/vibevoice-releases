@@ -3,6 +3,29 @@
     <channel>
         <title>VibeVoice</title>
         <item>
+            <title>1.1.4</title>
+            <pubDate>Thu, 09 Jul 2026 11:23:06 -0500</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+<h2>What's New in Vibe Voice 1.1.4</h2>
+<ul>
+  <li><b>Fixed:</b> In rare cases a very quick tap of the record key could leave the microphone on. It now always shuts off cleanly.</li>
+  <li><b>Fixed:</b> "Stop / Reset" now fully cancels a transcription in progress instead of letting it finish in the background.</li>
+  <li><b>Fixed:</b> A brief license-server outage could sign you out of your paid license. The app now rides out server hiccups for up to 7 days.</li>
+  <li><b>Fixed:</b> "Deactivate License" (for moving to a new Mac) now actually frees your seat.</li>
+  <li><b>Fixed:</b> Picking certain keys (arrows, symbols) as your shortcut could silently register a different key. Every key now either works correctly or is clearly not accepted.</li>
+  <li><b>Fixed:</b> Clearing the clipboard after auto-paste no longer wipes something you copied right afterward.</li>
+  <li><b>New:</b> A "Save transcript history" switch in Settings — turn it off and nothing is stored. History is also now capped at the most recent 500 entries.</li>
+  <li><b>Improved:</b> If the transcript history file is ever damaged, the app now opens normally instead of failing to launch.</li>
+  <li><b>Security:</b> Tightened the app's code-loading protections.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/zach-lloyd-dev/vibevoice-releases/releases/download/v1.1.4/VibeVoice-1.1.4.dmg" length="10257543" type="application/octet-stream" sparkle:edSignature="6lyb+F3NrGTqifEqqmD/3NZLx6W6T2ZJOP+xDiKXeGKfp7+JduY1ZMLo56yUQjlwOABnFbwIb6P1vWS69TjXAw=="/>
+        </item>
+        <item>
             <title>1.1.3</title>
             <pubDate>Thu, 25 Jun 2026 14:12:23 -0500</pubDate>
             <sparkle:version>4</sparkle:version>
