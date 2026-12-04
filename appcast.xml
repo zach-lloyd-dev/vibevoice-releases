@@ -3,6 +3,26 @@
     <channel>
         <title>VibeVoice</title>
         <item>
+            <title>1.1.5</title>
+            <pubDate>Fri, 04 Dec 2026 06:45:43 -0600</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+<h2>What's New in Vibe Voice 1.1.5</h2>
+<ul>
+  <li><b>New:</b> Record up to 3 hours in one go. The old limit was 5 minutes.</li>
+  <li><b>New:</b> Vibe Voice now keeps a copy of every recording, short dictations too, on your Mac in Application Support/VibeVoice/Recordings. The audio is saved while you speak, so a crash or quit does not lose it. Recordings never leave your Mac. To stop keeping them, turn off "Keep recordings" in Settings.</li>
+  <li><b>New:</b> Each kept recording is deleted after 90 days. You get a notice 2 days and 1 day before, so you can move any you want to keep. Vibe Voice will ask once for permission to send these notices.</li>
+  <li><b>Fixed:</b> Dictations longer than about a minute could come back with many words missing. Long dictations now keep their words.</li>
+  <li><b>Improved:</b> Whatever you had copied before dictating is back on your clipboard after the transcript pastes.</li>
+  <li><b>Security:</b> The speech model is now checked against a known-good copy before it loads.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/zach-lloyd-dev/vibevoice-releases/releases/download/v1.1.5/VibeVoice-1.1.5.dmg" length="10463496" type="application/octet-stream" sparkle:edSignature="qx5prmtAU3Zvz0dB5WzqitzrX0WOjLYCln2+acL18ed/UpXQ9daSfrI8rHjFXup6HUL1H8CUDhRK3T41ITfUBA=="/>
+        </item>
+        <item>
             <title>1.1.4</title>
             <pubDate>Thu, 09 Jul 2026 11:23:06 -0500</pubDate>
             <sparkle:version>5</sparkle:version>
