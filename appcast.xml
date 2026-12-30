@@ -3,6 +3,24 @@
     <channel>
         <title>VibeVoice</title>
         <item>
+            <title>1.1.7</title>
+            <pubDate>Tue, 29 Dec 2026 21:29:13 -0600</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[
+<h2>What's New in Vibe Voice 1.1.7</h2>
+<ul>
+  <li><b>New:</b> Vibe Voice is now free for everyone. No license key needed. If you bought it, thank you: you're covered for life.</li>
+  <li><b>Fixed:</b> Connecting AirPods or switching microphones while recording no longer throws your recording away. Vibe Voice transcribes what you said up to that point.</li>
+  <li><b>Improved:</b> The menu now has "Stop and Transcribe" and a separate "Cancel Without Transcribing".</li>
+  <li><b>Fixed:</b> The Troubleshooting link in Settings goes to the right page.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/zach-lloyd-dev/vibevoice-releases/releases/download/v1.1.7/VibeVoice-1.1.7.dmg" length="10393899" type="application/octet-stream" sparkle:edSignature="hIp6A6SfjdDepEBgP967XxDQ/oRqSXWErqThOsdp8IrxmGmLbekC1liwBf/1hoqRMlpnYGcF0e5RcyivXtGiBg=="/>
+        </item>
+        <item>
             <title>1.1.6</title>
             <pubDate>Mon, 28 Dec 2026 20:34:45 -0600</pubDate>
             <sparkle:version>7</sparkle:version>
